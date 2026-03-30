@@ -2,7 +2,7 @@
 
 <!-- Animated Typing SVG Header -->
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=35&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&multiline=true&repeat=true&width=800&height=100&lines=Ayush+kumar+%F0%9F%9A%80;AI+Engineer+%7C+Software+Developer;" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=35&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&multiline=true&repeat=true&width=800&height=100&lines=Arpit+Pachoriya+%F0%9F%9A%80;AI+Engineer+%7C+Software+Developer;" alt="Typing SVG" />
 </a>
 
 <!-- Animated Wave -->
@@ -165,7 +165,7 @@ const ayush = {
 
 <td width="50%" valign="top">
 
-### 🔬 AI SaaS Platform  
+### 🔬 Archmind_AI
 **Production-Ready SaaS System**
 
 - 🔐 **Authentication System:** Secure SSR-based auth with Supabase  
@@ -182,7 +182,7 @@ const ayush = {
 
 <td width="50%" valign="top">
 
-### ✈️ TravelAI — Smart Group Travel Planner  
+### ✈️ Musafir.ai — Smart Group Travel Planner  
 **AI-Powered Travel Platform**
 
 - 🤖 **AI-Powered:** Intelligent itinerary generation  
@@ -213,51 +213,6 @@ const ayush = {
 
 
 
-## 🐍 **Snake Eating My Contributions**
-
-![Snake animation](https://raw.githubusercontent.com/manaspros/manaspros/output/github-contribution-grid-snake-dark.svg)
-
-<!-- Snake Setup: Create .github/workflows/snake.yml in manaspros/manaspros repo:
-
-name: Generate Snake
-
-on:
-  schedule:
-    - cron: "0 */12 * * *"
-  workflow_dispatch:
-  push:
-    branches:
-      - main
-
-jobs:
-  build:
-    runs-on: ubuntu-latest
-    steps:
-      - name: Checkout
-        uses: actions/checkout@v3
-        
-      - name: Generate Snake
-        uses: Platane/snk@v3
-        with:
-          github_user_name: manaspros
-          outputs: |
-            dist/github-contribution-grid-snake.svg
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
-            
-      - name: Push to output branch
-        uses: crazy-max/ghaction-github-pages@v3
-        with:
-          target_branch: output
-          build_dir: dist
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
--->
-
-</div>
-
----
-
-<div align="center">
 
 ## 💼 **Professional Journey**
 
@@ -267,8 +222,8 @@ jobs:
 <tr>
 <td>
 
-### 🔬NIRVEONX
-**Jan 2026 - Present** | Android developer
+### 🔬Docplus
+**Jan 2026 - Present** | Full stack developer
 
 - Engineered 6+ mobile application modules including authentication, user dashboard.
 - Improving application responsiveness and stability.
@@ -278,8 +233,8 @@ jobs:
 </td>
 <td>
 
-### 🤖COLLEGEPUR
-**Dec 2025 - Jan 2026** | Full stack developer
+### 🤖Freelancing
+**Dec 2024 - Present** | Full stack developer
 
 - Diagnosed and resolved 20+ backend issues across Node.js services.
 - Improving system reliability and reducing API errors by 30%.
@@ -291,28 +246,9 @@ jobs:
 <tr>
 <td>
 
-### 📱 EASTRI
-**Oct 2025 - Dec 2025** |Full stack developer
-- Developed and maintained 10+ website components including landing pages,
-- 70-80% reduction in manual coding
-- Enterprise-scale design systems
-- 
 
-</td>
-<td>
 
-### ⚡FREELANCING
- | MERN DEVELOPER
 
-- No-code AI agent platform
-- Fine-tuned DeepSeek with LoRA
-- 
-- One-click workflow deployment
-
-</td>
-</tr>
-<tr>
-<td colspan="2">
 
 
 ## 🎓 **Education & Certifications**
@@ -328,8 +264,8 @@ jobs:
 **B.Tech in computer science**  
 IIIT Bhopal (2023 - 2027)
 
-**Class 12th: 93%** | **Class 10th: 89%**  
-Maa bharti sr. sec. school
+**Class 12th: 90.6%** | **Class 10th: 91.8%**  
+Mithi Gobindram public school
 
 </td>
 <td width="50%">
@@ -348,8 +284,8 @@ Maa bharti sr. sec. school
 
 **Status:** 🟢 **Available for Senior AI Engineer / SDE roles**  
 **Location:** Bhopal, India (Open to relocation worldwide)  
-**Email:** arr40381@gmail.com
-**Phone:** +918107842730
+**Email:** arpitpachoriya1672005.com
+**Phone:** +918103070706
 
 <p>
  
