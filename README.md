@@ -18,10 +18,10 @@
 
  **Software Engineer | SDET | AI Developer**
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ayush-kumar-rajak-24b159290?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Ayushkr2736)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:arr40381@gmail.com)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/ayush_iick?igsh=ODE4OHcyczFudDM4)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)]((https://www.linkedin.com/in/arpit-pachoriya-a3424a30a/)-24b159290?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/arpitpachoriya1672005-prog)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:arpitpachoriya1672005@gmail.com)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/arpit_pachoriya?igsh=ODE4OHcyczFudDM4)
 
 
 
@@ -36,7 +36,7 @@
 </div>
 
 ```python
-const ayush = {
+const arpit = {
     role: "Software Engineer | SDET | AI Developer",
     current_roles: {
         development: "Building scalable full stack and backend systems",
@@ -44,7 +44,7 @@ const ayush = {
         ai_engineering: "AI SaaS applications and LLM integrations",
         problem_solving: "Strong focus on DSA and algorithmic thinking"
     },
-    education: "B.Tech CSE (3rd Year) @ IIIT Bhopal",
+    education: "B.Tech CSE (4th Year) @ IIIT Bhopal",
     expertise: {
         software_engineering: [
             "💻 Full-Stack (React, Next.js, Node.js)",
@@ -222,24 +222,24 @@ const ayush = {
 <tr>
 <td>
 
-### 🔬Docplus
-**Jan 2026 - Present** | Full stack developer
+### 🔬CollegePur
+**Jan 2026 - Present** | Frontend developer
 
-- Engineered 6+ mobile application modules including authentication, user dashboard.
-- Improving application responsiveness and stability.
--Integrated 4+ backend APIs and optimized request handling to reduce loading time by 25%.
-- Collaborated with a 3+ member development team to test, debug.
+- Worked on frontend validation and UI testing to ensure smooth and responsive user experiences.
+- Tested and verified API integrations with frontend components for accurate data rendering.
+- Collaborated with developers to identify and fix UI bugs across multiple web pages.
+- Improved responsiveness and usability of frontend interfaces using modern web technologies.
 
 </td>
 <td>
 
-### 🤖Freelancing
-**Dec 2024 - Present** | Full stack developer
+### 🤖DocPlus Pvt. Ltd.
+**Sep 2025 - Present** | Full stack developer intern
 
-- Diagnosed and resolved 20+ backend issues across Node.js services.
-- Improving system reliability and reducing API errors by 30%.
+- Built and integrated 6+ backend services to support patient management, scheduling, and billing workflows.
+- Optimized API performance and database queries,
+- Reduced response time by 30% and improving system efficiency.
 - Enhanced 8+ REST API endpoints and optimized backend logic.
--support smoother communication between frontend and database services.
 
 </td>
 </tr>
